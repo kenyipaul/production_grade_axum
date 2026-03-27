@@ -1,0 +1,33 @@
+[package]
+name = "product_grade_axum"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+axum = { version = "0.7.5", features = ["macros"] }
+tokio = { version = "1.37.0", features = ["full"] }
+sqlx = { version = "0.8.0", features = [ "runtime-tokio-rustls", "postgres", "macros", "chrono", "uuid" ] }
+serde = { version = "1.0.197", features = ["derive"] }
+serde_json = "1.0.115"
+jsonwebtoken = "9.3.0"
+argon2 = "0.5.3"
+tower = "0.4.13"
+tower-http = { version = "0.5.2", features = ["cors", "trace", "catch-panic", "request-id", "util"] }
+tower_governor = "0.4.1"
+tracing = "0.1.40"
+tracing-subscriber = { version = "0.3.18", features = ["env-filter", "json"] }
+dotenvy = "0.15.7"
+validator = { version = "0.18.1", features = ["derive"] }
+uuid = { version = "1.8.0", features = ["v4", "serde"] }
+chrono = { version = "0.4.37", features = ["serde"] }
+anyhow = "1.0.81"
+thiserror = "1.0.58"
+axum-extra = { version = "0.9.3", features = ["cookie", "typed-header"] }
+secrecy = { version = "0.8.0", features = ["serde"] }
+config = "0.14.0"
+rand = "0.8.5"
+
+[dev-dependencies]
+tower = { version = "0.4.13", features = ["util"] }
+reqwest = { version = "0.12.3", features = ["json"] }
+pipe = "0.4.0"
